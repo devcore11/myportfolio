@@ -1,0 +1,13 @@
+@import "tailwindcss";
+/* @import "tw-animate-css"; */
+/* @plugin "daisyui"; */
+
+/* @plugin "tailwindcss-animate"; */
+@custom-variant dark (&:where(.dark, .dark *));
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  transition: background-color 0.3s, color 0.3s;
+}
